@@ -1,0 +1,6 @@
+*.db
+*.db.lock
+__pycache__/
+fichas.json
+entidades.json
+fichas.xlsx
