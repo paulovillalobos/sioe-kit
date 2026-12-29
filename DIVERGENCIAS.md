@@ -52,5 +52,5 @@ No modelo há títulos iguais em grupos diferentes: «Código SIOE» (entidade d
 - Os códigos de erro do serviço.
 - Se um segundo envio por webservice substitui o primeiro. As FAQ (2.5) só o dizem para o ficheiro Excel.
 - Se a resposta a um envio avisa que a ficha ficou Provisória.
-- Quais são os campos obrigatórios para o webservice. As Perguntas e Respostas (n.º 5) dizem que o contrato não obriga a nenhum e que o que faltar se preenche no portal.
+- O que responde o webservice quando falta um dos 13 campos mínimos para criar a ficha (FAQ 2.47).
 - O nome só aceita letras, números e espaços (p. 26). Não dizem o que fazer com nomes com hífen ou apóstrofo.

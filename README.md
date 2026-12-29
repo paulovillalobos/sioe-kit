@@ -17,9 +17,9 @@ Python 3.9 ou mais recente, sem dependências.
 
 Ao escrever as regras apareceram algumas coisas que podem poupar tempo a quem está a integrar.
 
-Os exemplos do manual de webservices (v2.1) usam códigos que não existem nas tabelas: `MotivoEntrada` 05, `TipoContrato` 01, `Distrito` 11, `ProfissaoCPP` 2521.1 e outros. Copiados tal como estão, dão erro. A lista está em [DIVERGENCIAS.md](DIVERGENCIAS.md).
+Os exemplos do manual de webservices (v2.1) usam códigos que não existem nas tabelas: `MotivoEntrada` 05, `TipoContrato` 01, `Distrito` 11, `ProfissaoCPP` 2521.1 e outros. Copiados tal como estão, são códigos inválidos. A lista está em [DIVERGENCIAS.md](DIVERGENCIAS.md).
 
-Pela documentação, a resposta a um envio traz `Sucesso` e a lista de erros, mas não o estado em que a ficha ficou. Uma ficha com dados em falta é criada na mesma, como Provisória (FAQ 2.47; as Perguntas e Respostas técnicas, n.º 5, confirmam que o contrato do webservice não obriga a nenhum campo), e as provisórias não passam para o mês seguinte (Guia, p. 15). É por isso que o envio lê sempre de volta.
+Pela documentação, a resposta a um envio traz `Sucesso` e a lista de erros, mas não o estado em que a ficha ficou. Se os 13 campos mínimos estiverem certos, uma ficha com outros dados em falta é criada na mesma, como Provisória (FAQ 2.47), e as provisórias não passam para o mês seguinte (Guia, p. 15). É por isso que o envio lê sempre de volta.
 
 O modelo de Excel não usa os nomes das Instruções de preenchimento («NIF Trabalhador», «Data Nascimento») e repete títulos («Código SIOE» aparece duas vezes). `python3 -m sioekit excel --titulos` mostra as 73 colunas.
 
